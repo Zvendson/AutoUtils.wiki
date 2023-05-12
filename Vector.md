@@ -10,7 +10,7 @@ This will create an vector of size 4 and a current size of 0.
 Empty fields are always set to Null as default.
 Now Set your values like:
 
-```
+```autoit
 _Vector_Push($aVector, "Test 1")
 _Vector_Push($aVector, "Test 2")
 _Vector_Push($aVector, "Test 3")
