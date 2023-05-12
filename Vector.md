@@ -2,7 +2,7 @@ How To Use:
 
 Initialize your vector like:
 
-```
+```autoit
 Local $aVector = _Vector_Init(4)
 ```
 
@@ -33,7 +33,7 @@ the capacity if needed.
 
 Now you can loop through your values like:
 
-```
+```autoit
 For $vValue In _Vector_GetBuffer($aVector)
     ConsoleWrite($vValue & @LF)
 Next
@@ -41,7 +41,7 @@ Next
 
 Or like:
 
-```
+```autoit
 For $i = 0 To _Vector_GetSize($aVector) - 1
     ConsoleWrite($i & " = " & _Vector_Get($aVector, $i) & @LF)
 Next
@@ -49,7 +49,7 @@ Next
 
 And delete values with:
 
-```
+```autoit
 _Vector_EraseValue($aVector, "Test") ;~ Will remove all entries with the value "Test"!
 _Vector_Erase($aVector, 1)
 _Vector_Clear($aVector)
