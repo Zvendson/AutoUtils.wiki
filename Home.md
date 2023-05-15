@@ -4,4 +4,5 @@
 
 
 ## Guides:
-* [Vector]
+#### Datatypes:
+* [Vectors](Guides/Vector.md)
