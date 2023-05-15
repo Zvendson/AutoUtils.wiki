@@ -1,1 +1,1 @@
-by Zvendson and Nadav
+by [Zvend](https://github.com/Zvendson) and [Nadav](https://github.com/goldenadav)
