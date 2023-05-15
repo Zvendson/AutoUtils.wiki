@@ -1,5 +1,3 @@
-# AutoUtils Wiki
-
 <Description Placeholder>
 
 
