@@ -5,4 +5,4 @@
 
 ## Guides:
 #### Datatypes:
-* [Vectors](Guides/Vector.md)
+* [Vectors](https://github.com/Zvendson/AutoUtils/wiki/Vector)
